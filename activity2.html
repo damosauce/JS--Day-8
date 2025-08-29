@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <p id="details"></p>
+    <script>
+        class Car{
+            constructor(brand){
+                this.brand=brand
+            }
+            present(){
+                return "I have a "+ this.brand
+            }
+        }
+        class Model extends Car{
+            constructor(brand,model){
+                super(brand)
+                this.model= model
+            }
+            show(){
+                return this.present()+" It is a "+this.model
+                
+            }
+
+        }
+        let MyCar=new Model("Tesla.","Model X")
+        document.getElementById("details").innerHTML=MyCar.show()
+
+    </script>
+</body>
+</html>
